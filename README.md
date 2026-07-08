@@ -1,6 +1,6 @@
 ## Computer Vision 2026 Term Project Exhibition
 
-### 3D & AR
+### 3D and AR
 * **MakeYourBrick: Image to 3D Lego Bricks** [[Github]](https://github.com/lloydkwak/MakeYourBrick) 🏆
   * Author: 곽동건
   * Method: SAM 2, SAM 3D Object
@@ -77,7 +77,7 @@
 
 
 
-### Characters
+### Characters and Text
 * **다듬 (Dadeum): AI 기반 프레젠테이션 슬라이드 디자인 일관성 분석 서비스** [[Github]](https://github.com/CH0I-HANNA/Dadeum) 🏆
   * Author: 최한나
   * Method
@@ -100,7 +100,7 @@
 
 
 
-### Face, Gesture, and Human Pose
+### Face, Gesture, and Human
 * **Mirri: AI 면접 연습 플랫폼** [[Github]](https://github.com/dnjsgkfka/Mirri) [[Homepage]](https://mirri-ai.vercel.app/) 🏆
   * Author: 원하람
   * Method
